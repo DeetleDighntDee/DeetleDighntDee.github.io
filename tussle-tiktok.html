@@ -70,6 +70,10 @@ input[type=text]:focus{outline:2px solid var(--gold)}
 .links{display:grid;gap:10px;margin-top:6px}
 .small-links{text-align:center;font-size:15px;color:var(--muted);margin-top:18px}
 .small-links a{color:var(--gold)}
+.submit-box{background:linear-gradient(180deg,#201a2c,#120f19);border:2px solid var(--gold);border-radius:14px;padding:22px 18px;text-align:center;margin-top:26px}
+.submit-box h3{font-family:Cinzel,serif;color:var(--gold);font-size:22px;line-height:1.3;margin-bottom:10px}
+.submit-box p{font-size:19px;line-height:1.5;margin:0}
+.submit-box .btn{font-size:20px;padding:18px}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--gold);color:#1a1408;padding:10px 16px;border-radius:10px;font-family:Cinzel,serif;font-size:14px;opacity:0;transition:opacity .3s;pointer-events:none}
 .toast.on{opacity:1}
 .card-wrap{display:none;text-align:center;margin-top:4px}
@@ -144,8 +148,12 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:30px}
       <div class="hint" style="text-align:center">Paste it in the comments of any Tussle video. The Council reads every one.</div>
       <a class="btn ghost" id="emailBtn" href="#" target="_blank" rel="noopener">Join the Village Ledger (Email)</a>
     </div>
+    <div class="submit-box">
+      <h3>Bring Your Valises to the Hat Council</h3>
+      <p>Film a 20-second video. Read your proclamation out loud, then name your Valises: the problems and burdens you carry that were never yours.</p>
+      <a class="btn" id="submitLink" href="#" target="_blank" rel="noopener">Submit to the Hat Council</a>
+    </div>
     <div class="small-links">
-      Film yourself reading it and <a id="submitLink" href="#" target="_blank" rel="noopener">Submit to the Council</a><br>
       <a href="#" id="again">Tussle again</a>
     </div>
   </section>
